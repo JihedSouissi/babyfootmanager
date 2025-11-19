@@ -38,13 +38,13 @@ ws.onmessage = (event) => {
     }
 };
 
-// Clear and repopulate the games list
+// Clear the games list
 function renderGames(games) {
     gamesList.innerHTML = '';
     games.forEach(addGameToList);
 }
 
-// Create and append a list item for a game
+// Create a list item for a game
 function addGameToList(game) {
     const li = document.createElement('li');
     li.dataset.id = game.id;
