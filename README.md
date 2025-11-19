@@ -2,6 +2,8 @@
 
 A real-time web application for managing foosball (babyfoot) games, built with Node.js, Express, PostgreSQL, and WebSockets.
 
+![BabyFoot Manager Screenshot](Screenshots/Capture%20d'%C3%A9cran%202025-11-19%20220416.png)
+
 ## Prerequisites
 
 - Node.js (v14 or later)
