@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BF Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Main game management section -->
+        <div class="main-content">
+            <header>
+                <h1>BF Manager</h1>
+            </header>
+            <!-- Form to add a new game -->
+            <div class="add-game">
+                <input type="text" id="new-game-name" placeholder="Nouvelle partie ...">
+                <button id="add-game-button">Ajouter</button>
+            </div>
+            <!-- List of existing games -->
+            <div class="games-list-container">
+                <div class="games-header">
+                    <h2>Les parties</h2>
+                    <span id="active-games-count" class="count-badge">0</span>
+                </div>
+                <ul id="games-list"></ul>
+            </div>
+        </div>
+        <!-- Chat section for real-time messaging -->
+        <div class="chat-container">
+            <div class="chat-header">
+                <h2>Tchat</h2>
+            </div>
+            <div class="chat-log" id="chat-log"></div>
+            <div class="chat-input">
+                <input type="text" id="nickname-input" placeholder="Nickname ...">
+                <input type="text" id="message-input" placeholder="Bien et toi ?">
+                <button id="send-message-button">Envoyer</button>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
